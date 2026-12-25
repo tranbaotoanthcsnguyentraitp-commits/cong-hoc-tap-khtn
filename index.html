@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c78">
+  <meta name="description" content="Cổng học tập môn Khoa học tự nhiên Trường THCS Nguyễn Trãi.">
+  <title>Cổng học tập KHTN | THCS Nguyễn Trãi</title>
+  <link rel="icon" href="assets/logo-thcs-nguyen-trai.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo-thcs-nguyen-trai.png" alt="Logo Trường THCS Nguyễn Trãi">
+      <div><strong>TRƯỜNG THCS NGUYỄN TRÃI</strong><span>CỔNG HỌC TẬP TRỰC TUYẾN</span></div>
+    </div>
+    <div class="top-meta"><span class="live-dot"></span> Học tập mọi lúc, mọi nơi</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>✦</span> KẾT NỐI TRI THỨC · KHÁM PHÁ KHOA HỌC</div>
+        <h1>Mỗi ngày một khám phá,<br><em>mỗi bài học một bước tiến.</em></h1>
+        <p>Không gian học tập Khoa học tự nhiên dành cho học sinh khối 6–9. Chọn đúng lớp, đúng bài và bắt đầu hành trình chinh phục kiến thức.</p>
+        <div class="hero-pills"><span>🔬 Khoa học tự nhiên</span><span>📚 Bộ sách Kết nối tri thức</span><span>🎓 Lớp 6–9</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet">⚛</div><div class="float-card card-one">🧪 <b>Hóa học</b></div>
+        <div class="float-card card-two">🌱 <b>Sinh học</b></div><div class="float-card card-three">⚡ <b>Vật lí</b></div>
+        <div class="spark s1">✦</div><div class="spark s2">✧</div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="section-heading">
+        <div><div class="eyebrow dark">BẮT ĐẦU HỌC TẬP</div><h2>Thông tin học sinh</h2><p>Chỉ cần điền thông tin bên dưới — không cần Gmail, không cần tạo mật khẩu.</p></div>
+        <div class="secure-note"><span>🔒</span><span>Truy cập nhanh<br><b>Không cần tài khoản email</b></span></div>
+      </div>
+
+      <form id="studentForm" class="student-form" novalidate>
+        <label class="field field-name"><span>Họ và tên học sinh <i>*</i></span><input id="studentName" type="text" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name" maxlength="80" required></label>
+        <label class="field"><span>Lớp <i>*</i></span><input id="studentClass" type="text" placeholder="Ví dụ: 7/5" maxlength="5" required></label>
+        <label class="field"><span>Khối <i>*</i></span><select id="grade" required><option value="">Chọn khối</option><option value="6">Khối 6</option><option value="7">Khối 7</option><option value="8">Khối 8</option><option value="9">Khối 9</option></select></label>
+        <label class="field field-lesson"><span>Bài học muốn truy cập <i>*</i></span><select id="lesson" required disabled><option value="">Vui lòng chọn khối trước</option></select></label>
+        <button class="primary-btn" type="submit">Vào không gian học tập <span>→</span></button>
+        <p class="form-error" id="formError" role="alert"></p>
+      </form>
+      <div class="form-foot"><span>💡</span> Lưu ý: Nhập lớp theo định dạng <b>khối/lớp</b>, ví dụ <b>7/5</b>.</div>
+    </section>
+
+    <section id="welcomePanel" class="welcome-panel hidden" aria-live="polite">
+      <div class="welcome-top"><div><span class="success-tag">✓ ĐÃ SẴN SÀNG</span><h2 id="welcomeTitle">Chào mừng em!</h2><p id="welcomeMeta"></p></div><button id="changeStudent" class="ghost-btn" type="button">Đổi thông tin</button></div>
+      <div class="lesson-panel">
+        <div class="lesson-icon">📖</div><div class="lesson-copy"><span class="eyebrow dark">BÀI HỌC ĐÃ CHỌN</span><h3 id="selectedLessonTitle"></h3><p id="selectedLessonChapter"></p></div>
+        <div class="lesson-badge">KHTN <b id="selectedGrade"></b></div>
+      </div>
+      <div class="next-steps">
+        <div><span class="step-number">01</span><b>Chuẩn bị học tập</b><p>Đọc tên bài và xác định nội dung cần ôn tập.</p></div>
+        <div><span class="step-number">02</span><b>Học theo hướng dẫn</b><p>Thực hiện nhiệm vụ, ghi lại câu hỏi chưa hiểu.</p></div>
+        <div><span class="step-number">03</span><b>Củng cố kiến thức</b><p>Hoàn thành hoạt động luyện tập do giáo viên giao.</p></div>
+      </div>
+      <p class="content-note">Danh mục bài học giúp em chọn đúng nội dung theo sách Kết nối tri thức. Giáo viên có thể bổ sung liên kết bài giảng, phiếu học tập và bài kiểm tra cho từng bài trong tệp <code>app.js</code>.</p>
+    </section>
+
+    <section class="features">
+      <div class="feature"><span class="feature-icon blue">🧭</span><div><b>Chọn đúng bài học</b><p>Danh mục được chia theo khối và chương.</p></div></div>
+      <div class="feature"><span class="feature-icon green">📱</span><div><b>Học trên mọi thiết bị</b><p>Giao diện tương thích điện thoại và máy tính.</p></div></div>
+      <div class="feature"><span class="feature-icon gold">🌟</span><div><b>Dễ dàng truy cập</b><p>Không cần Gmail hay mật khẩu cá nhân.</p></div></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand"><img src="assets/logo-thcs-nguyen-trai.png" alt=""><span><b>TRƯỜNG THCS NGUYỄN TRÃI</b><small>PHƯỜNG TÂN PHÚ</small></span></div><span>© <span id="year"></span> · Cổng học tập Khoa học tự nhiên</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
